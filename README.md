@@ -1,5 +1,15 @@
 # 💫 About Me:
-I am a AI developer work with A.I. . I use toatly 1.2 millio token for making one project <br>forntend I know these is small for one project but at this time i dont upgrade that  . These is a excepted  1.2 million  . I am a bca student of 1 year and little know about pograming language . <br>I am a 18 year old boy and doing artifical intelligent and machine learning  as a specification in bca <br>. I am a typer too my max speed is 40 nowdays <br>
+Hi, I'm Aayush Gupta
+
+BCA student (AI & Machine Learning) | Seeking an internship
+
+## About me
+
+I'm an 18-year-old BCA student specializing in Artificial Intelligence and Machine Learning. I enjoy building web projects with Python and Node.js, and I use AI tools to learn and build faster. I'm looking for an internship where I can grow my skills and contribute to a real team.
+
+## Tech stack
+
+Python | Node.js | Unity | Netlify | GitHub
 
 
 ## 🌐 Socials:
